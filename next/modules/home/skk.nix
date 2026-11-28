@@ -21,7 +21,7 @@ let
         yaskkserv2_make_dictionary --utf8 --dictionary-filename="$out/dictionary.yaskkserv2" \
           ${pkgs.skkDictionaries.l}/share/skk/SKK-JISYO.L
       '';
-  # Both backends accept EUC-JP readings and return UTF-8 candidates.
+  # Both backends use UTF-8 for readings and candidates.
   command =
     if cfg.useYaskkserv2 then
       [
@@ -29,6 +29,7 @@ let
         # Do not inherit machine-wide Google lookup or network settings.
         "--config-filename=/dev/null"
         "--google-japanese-input=disable"
+        "--midashi-utf8"
         "--listen-address=${address}"
         "--port=${port}"
         "--no-daemonize"
@@ -40,7 +41,7 @@ let
         "--port"
         port
         "--incoming-charset"
-        "EUC-JP"
+        "UTF-8"
       ];
   start = pkgs.writeShellScript "start-skk-server" ''
     # A separately managed listener (e.g. the legacy nix-darwin job) is not ours

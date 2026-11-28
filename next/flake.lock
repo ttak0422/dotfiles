@@ -69,11 +69,11 @@
         "v3-track": "v3-track"
       },
       "locked": {
-        "lastModified": 1795874581,
-        "narHash": "sha256-+WT3o1W9Xnpru5rvNimf2tkN0DSzwqE8XRyeLqrSDuw=",
+        "lastModified": 1795877028,
+        "narHash": "sha256-lBjWFeQUkdWJLoJ4MpxqDJCwLzYpYYbaSvn4yyofws0=",
         "owner": "ttak0422",
         "repo": "dotfiles-nvim",
-        "rev": "3511348be69ebdd8e48e45ab2677f82f43c01903",
+        "rev": "e0f5202927d96b002f51e2e6afa9843e5e7de9b4",
         "type": "github"
       },
       "original": {

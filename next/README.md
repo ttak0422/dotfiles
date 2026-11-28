@@ -96,10 +96,11 @@ Enable **SKKServ**, open its **i** details, and configure:
 
 - Address: **127.0.0.1**
 - TCP port: **1178**
-- Heading/request encoding: **EUC-JP** (fixed on older macSKK versions)
+- Heading/request encoding: **UTF-8** (requires macSKK 2.18 or newer)
 - Response encoding: **UTF-8**
 
-Run **Connection Test** and save the settings. See the
+Run **Connection Test**, save the settings, and try converting `てんき` to
+`天気`. A connection test alone does not verify the encoding. See the
 [official dictionary settings](https://github.com/mtgto/macSKK/blob/main/docs/config/dictionary.md).
 Keep your existing learned dictionary.
 
