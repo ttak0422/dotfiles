@@ -69,11 +69,11 @@
         "v3-track": "v3-track"
       },
       "locked": {
-        "lastModified": 1795847779,
-        "narHash": "sha256-fk8s2oVzOQualys5feR/UVu9397HyakJiBvWlcu+NsE=",
+        "lastModified": 1795874581,
+        "narHash": "sha256-+WT3o1W9Xnpru5rvNimf2tkN0DSzwqE8XRyeLqrSDuw=",
         "owner": "ttak0422",
         "repo": "dotfiles-nvim",
-        "rev": "e7db18e4a8c34658dc06ea449638e1bfcbf10bc0",
+        "rev": "3511348be69ebdd8e48e45ab2677f82f43c01903",
         "type": "github"
       },
       "original": {
@@ -799,11 +799,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795847495,
-        "narHash": "sha256-HMCA57aviQaNPE+C6WZ7Nd5LpuEm9LaSH8TXpdf0liQ=",
+        "lastModified": 1795874438,
+        "narHash": "sha256-AImNA3lGBkBFQHk0BJoahXMQc+GDPitOSwsoMdEj1hc=",
         "owner": "ttak0422",
         "repo": "slackbuf.nvim",
-        "rev": "ffc6b0725cb5535cf5114a1e1fc4634dc06d9415",
+        "rev": "44bd77bb8d7c8292d9de485b64bc6778ad4e655c",
         "type": "github"
       },
       "original": {
