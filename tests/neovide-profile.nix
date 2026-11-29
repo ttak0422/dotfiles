@@ -4,6 +4,7 @@ let
   packages = {
     "v3/default" = "/test/default-editor";
     "v3/neovide" = "/test/neovide-editor";
+    "v3/neovide-biz" = "/test/biz-neovide-editor";
   };
   next = import ../next/modules/home/editor.nix {
     inputs.dotfiles-nvim.packages.aarch64-darwin = packages;
@@ -19,7 +20,8 @@ let
 in
 assert next.home.packages == [ packages."v3/default" "/test/neovide-app" ];
 assert builtins.match ".*neovim-bin = \"/test/neovide-editor/bin/nvim\".*" config != null;
-assert config == legacy.xdg.configFile."neovide/config.toml".text;
+assert builtins.match ".*neovim-bin = \"/test/biz-neovide-editor/bin/nvim\".*"
+  legacy.xdg.configFile."neovide/config.toml".text != null;
 {
   terminal = packages."v3/default";
   neovide = packages."v3/neovide";
