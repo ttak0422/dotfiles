@@ -25,6 +25,11 @@ outside that list are preserved (`cleanup = "none"`).
 VS Code extensions are managed separately. Run `code --update-extensions` to
 update installed extensions, then reload VS Code to use them.
 
+Legacy Neovim and Neovide use SlackBuf with OAuth only. Make
+`SLACKBUF_OAUTH_CLIENT_ID` available to the editor process with your approved
+Slack app's public Client ID, then run `:SlackBuf`. The next-generation setup
+is unchanged.
+
 ## Next-generation setup
 
 The isolated MacBook configuration lives in [next/](next/README.md).
