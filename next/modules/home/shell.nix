@@ -38,6 +38,8 @@
       auto_sync = false;
       update_check = false;
       enter_accept = false;
+      workspaces = true;
+      search.filters = [ "workspace" "global" "session" ];
     };
   };
   home.sessionVariables.FZF_CTRL_R_COMMAND = "";
