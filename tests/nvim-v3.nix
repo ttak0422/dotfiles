@@ -7,12 +7,17 @@ let
   module = import ../nix/modules/shared/nvim.nix {
     inputs'.dotfiles-nvim = { inherit packages; };
   };
-  package = packages."v3/default";
-  hostPackages = flake.darwinConfigurations.darwin.config.environment.systemPackages;
+  package = packages."v3/biz";
+  host = flake.darwinConfigurations.darwin.config;
+  hostPackages = host.environment.systemPackages;
+  neovide = packages."v3/neovide-biz";
+  neovideConfig = host.home-manager.users.${host.system.primaryUser}.xdg.configFile."neovide/config.toml".text;
 in
 assert map (p: p.drvPath) module.environment.systemPackages == [ package.drvPath ];
 assert builtins.elem package.drvPath (map (p: p.drvPath) hostPackages);
+assert neovideConfig == "frame = \"none\"\nneovim-bin = \"${neovide}/bin/nvim\"\n";
 {
   inherit system;
+  neovide = neovide.drvPath;
   package = package.drvPath;
 }
