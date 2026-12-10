@@ -6,6 +6,7 @@
     ../modules/darwin/fonts.nix
     ../modules/darwin/apps.nix
   ];
+  nixpkgs.hostPlatform = "aarch64-darwin";
   system.stateVersion = 6;
   system.primaryUser = username;
   users.users.${username}.home = homeDirectory;
