@@ -42,12 +42,12 @@
       search.filters = [ "workspace" "global" "session" ];
     };
   };
-  home.sessionVariables.FZF_CTRL_R_COMMAND = "";
   programs.fzf = {
     enable = true;
     defaultCommand = "fd --type f";
-    fileWidgetCommand = "fd --type f";
-    changeDirWidgetCommand = "fd --type d";
+    historyWidget.zsh.command = "";
+    fileWidget.command = "fd --type f";
+    changeDirWidget.command = "fd --type d";
   };
   programs.zoxide.enable = true;
 }
