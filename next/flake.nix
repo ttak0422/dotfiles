@@ -11,6 +11,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     dotfiles-nvim.url = "github:ttak0422/dotfiles-nvim";
+    nagi.follows = "dotfiles-nvim/v3-nagi";
     neru = {
       url = "github:y3owk1n/neru";
       inputs.nixpkgs.follows = "nixpkgs";

@@ -657,6 +657,10 @@
         "darwin": "darwin",
         "dotfiles-nvim": "dotfiles-nvim",
         "home-manager": "home-manager",
+        "nagi": [
+          "dotfiles-nvim",
+          "v3-nagi"
+        ],
         "neru": "neru",
         "nixpkgs": "nixpkgs_4",
         "yaskkserv2": "yaskkserv2"

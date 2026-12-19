@@ -1,6 +1,14 @@
 { inputs, pkgs, ... }:
 {
-  imports = [ inputs.neru.darwinModules.default ];
+  imports = [
+    inputs.nagi.darwinModules.default
+    inputs.neru.darwinModules.default
+  ];
+
+  programs.nagi = {
+    enable = true;
+    neovim = inputs.dotfiles-nvim.packages.${pkgs.stdenv.hostPlatform.system}."v3/nagi";
+  };
 
   services.neru = {
     enable = true;
