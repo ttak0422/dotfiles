@@ -38,4 +38,12 @@ if [ "$action" = switch ]; then
   sudo /usr/bin/env DOTFILES_USERNAME="$DOTFILES_USERNAME" DOTFILES_HOME="$DOTFILES_HOME" \
     "$PWD/result/sw/bin/darwin-rebuild" switch \
     --impure --no-update-lock-file --flake "$PWD#macbook"
+
+  # Launch Services can retain the previous Neovim store path in LSEnvironment.
+  # Refresh the installed bundle as the logged-in user after activation.
+  app='/Applications/Nix Apps/Nagi.app'
+  lsregister=/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister
+  if [ -d "$app" ] && ! "$lsregister" -f "$app"; then
+    echo "Nagi was installed, but Launch Services could not refresh its registration." >&2
+  fi
 fi
