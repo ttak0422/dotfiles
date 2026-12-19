@@ -5,6 +5,7 @@
     eza # List directory contents with richer formatting.
     fd # Find files and directories by name.
     ripgrep # Search file contents with regular expressions.
+    tokei # Count lines of code by language.
     sd # Find and replace text using regular expressions.
     nodejs # Node.js runtime, including npm and npx.
     htop # Monitor and manage running processes interactively.
