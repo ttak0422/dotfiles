@@ -10,7 +10,15 @@
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    dotfiles-nvim.url = "github:ttak0422/dotfiles-nvim/fix/komado-track-v1";
+    dotfiles-nvim = {
+      url = "github:ttak0422/dotfiles-nvim/fix/komado-track-v1";
+      inputs.v3-track.follows = "track";
+    };
+    track = {
+      url = "github:ttak0422/track";
+      inputs.nixpkgs.follows = "dotfiles-nvim/v3-nixpkgs";
+    };
+    track-lab.url = "github:ttak0422/track-lab";
     nagi.follows = "dotfiles-nvim/v3-nagi";
     neru = {
       url = "github:y3owk1n/neru";

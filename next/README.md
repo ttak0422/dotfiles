@@ -76,6 +76,18 @@ The full system build and activation on a fresh Mac have not yet been verified.
 Open Ghostty after applying the configuration; its settings and fonts are included.
 Complete application sign-ins and macOS permission prompts as needed.
 
+### Track skills for local agents
+
+Home Manager links the same Track and Track Lab skills into `~/.agents/skills`
+for Codex and `~/.claude/skills` for Claude Code. Other skills in those directories
+stay in place. Remove earlier copies of the same skills before switching, including
+any installed through an agent's plugin manager. Install the agent clients separately.
+
+The shell gets the Track CLI, fetch commands and PDF extractor from the same
+Nix environment. Neovim uses the same Track revision. To update, run
+`nix flake update track track-lab` in `next`, review the lock file and apply the
+configuration. Start a fresh login shell and check `track skills` for the core list.
+
 ### Neru keyboard navigation
 
 After applying, quit Homerow if it is still running so it does not claim the
