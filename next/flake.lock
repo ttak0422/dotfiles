@@ -70,17 +70,17 @@
         "v3-track": "v3-track"
       },
       "locked": {
-        "lastModified": 1797728747,
-        "narHash": "sha256-bYXRtsCxX7fZDPkiEDcBJM0qF7Q2jf7SFtp72JPpFbM=",
+        "lastModified": 1797729730,
+        "narHash": "sha256-5a9cDwfDIQSBx4EtCtQ7BIfTIvVr3xbI0VHlgLiAXqk=",
         "owner": "ttak0422",
         "repo": "dotfiles-nvim",
-        "rev": "ce9db04c2adf8ee37b44b29696018b3e1eeb2b88",
+        "rev": "8cf4070661e0199b578c4c9f2c95613d74367b92",
         "type": "github"
       },
       "original": {
         "owner": "ttak0422",
+        "ref": "fix/komado-track-v1",
         "repo": "dotfiles-nvim",
-        "rev": "ce9db04c2adf8ee37b44b29696018b3e1eeb2b88",
         "type": "github"
       }
     },
@@ -889,11 +889,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797729229,
-        "narHash": "sha256-+F3kR9nHYwHMb2Zjp/Z1c2sMbJW8y47LQ9HPnoWImhA=",
+        "lastModified": 1797729542,
+        "narHash": "sha256-s9ZJ1dgtoK+naitv9xu9d1fawZjImnU4qbc2OhjKgOQ=",
         "owner": "ttak0422",
         "repo": "track",
-        "rev": "a33e8a788cf00b8eebed3395fe15e9f78023213e",
+        "rev": "44e586ed604224e64c016940f4e9a81ff61203bd",
         "type": "github"
       },
       "original": {
