@@ -72,16 +72,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1797730354,
-        "narHash": "sha256-adrnD8J3fAXwiEQusOIAVw8Ue3yrCSEoJZvvS2fgsF8=",
+        "lastModified": 1797763862,
+        "narHash": "sha256-KnMxzltD1jCaHrbk20jae5ZDgpc96pSWIkFcEoXC2lI=",
         "owner": "ttak0422",
         "repo": "dotfiles-nvim",
-        "rev": "248f1a808443b2891611e72b3e9d18af67b9c965",
+        "rev": "914e7c6638edfd5fca1cf66e075800b50b4bad59",
         "type": "github"
       },
       "original": {
         "owner": "ttak0422",
-        "ref": "fix/komado-track-v1",
         "repo": "dotfiles-nvim",
         "type": "github"
       }

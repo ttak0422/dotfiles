@@ -11,7 +11,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     dotfiles-nvim = {
-      url = "github:ttak0422/dotfiles-nvim/fix/komado-track-v1";
+      url = "github:ttak0422/dotfiles-nvim";
       inputs.v3-track.follows = "track";
     };
     track = {
