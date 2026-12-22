@@ -33,8 +33,13 @@ git config --file "$HOME/.config/git/identity" user.name 'YOUR NAME'
 git config --file "$HOME/.config/git/identity" user.email 'YOUR EMAIL'
 ```
 
-Both `macbook build` and `macbook switch` check this file before starting a
-Nix build. From the repository root you can also run `make preflight-next`.
+Home Manager manages `~/.gitconfig` with `user.useConfigOnly = true`. If a
+temporary `XDG_CONFIG_HOME` hides your identity, Git refuses to guess your
+name or email. Use the commands above to edit your private identity.
+
+Both `macbook build` and `macbook switch` check for `~/.config/git/identity`
+before starting a Nix build. From the repository root you can also run
+`make preflight-next`.
 
 Then clone and build:
 

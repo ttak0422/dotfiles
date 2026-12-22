@@ -1,5 +1,12 @@
 { config, pkgs, ... }:
 {
+  # Keep this guard outside XDG_CONFIG_HOME so an isolated test environment
+  # cannot silently use the macOS account name and hostname for commits.
+  home.file.".gitconfig".text = ''
+    [user]
+        useConfigOnly = true
+  '';
+
   programs.git = {
     enable = true;
     lfs.enable = true;
