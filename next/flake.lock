@@ -72,11 +72,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798129497,
-        "narHash": "sha256-KAMLs+LMqY0pDIFScciiFDaSsKG6L5jYsWsabLShDHM=",
+        "lastModified": 1798132225,
+        "narHash": "sha256-RFxbiVHle8YVkb9S1GoZQ6BNbYTiGAh/mDApaHIFfz4=",
         "owner": "ttak0422",
         "repo": "dotfiles-nvim",
-        "rev": "b25d2e15f03176e7cee75a99b3cd787f16ac2739",
+        "rev": "172a2838f063ce7bb97e8c7f929d3d0513b69bc7",
         "type": "github"
       },
       "original": {
@@ -825,11 +825,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795699994,
-        "narHash": "sha256-KQlwNKFZow/jdNJSDU9HqeJPUHWYXvNzgsQSbmhJEtI=",
+        "lastModified": 1798129321,
+        "narHash": "sha256-KmnP5Wv9e2D3cKptLOBgPNkV1BH2/eIuk2oQHajTTfM=",
         "owner": "ttak0422",
         "repo": "meian.nvim",
-        "rev": "c4550cc1158fb94dfda89dc388371d3e57391ac8",
+        "rev": "58e7ebf0a0bcc03939f27ed480a63bc693053fea",
         "type": "github"
       },
       "original": {
