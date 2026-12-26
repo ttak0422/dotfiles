@@ -9,6 +9,24 @@ in
   # Nix provides the app bundle without installing Homebrew's Neovim dependency.
   home.packages = [ nvim pkgs.neovide ];
 
+  xdg.configFile."nagi/config.toml".text = ''
+    frame = "none"
+
+    [window_padding]
+    top = 48
+    bottom = 48
+    right = 48
+    left = 48
+
+    [markdown]
+    auto = true
+
+    [cursor]
+    smear = true
+    duration = 0.12
+    easing = "scroll"
+  '';
+
   xdg.configFile."neovide/config.toml".text = ''
     frame = "none"
     neovim-bin = "${neovideNvim}/bin/nvim"
