@@ -21,6 +21,9 @@ in
     [markdown]
     auto = true
 
+    [pdf]
+    cursor = false
+
     [cursor]
     smear = true
     duration = 0.12
