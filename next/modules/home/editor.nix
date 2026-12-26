@@ -28,6 +28,10 @@ in
     smear = true
     duration = 0.12
     easing = "scroll"
+
+    [effects.crt]
+    enabled = false
+    chroma = 0.5
   '';
 
   xdg.configFile."neovide/config.toml".text = ''
