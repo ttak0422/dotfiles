@@ -72,11 +72,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798302513,
-        "narHash": "sha256-RlCEBbbSjPBlCa6gh+Sbl1r/CUKgSDetbXlIlYfr3ic=",
+        "lastModified": 1798337621,
+        "narHash": "sha256-fvbVSZz8G0etSFzRfJSw//Zdnty+kYxUm0LIOPxbJaY=",
         "owner": "ttak0422",
         "repo": "dotfiles-nvim",
-        "rev": "65ec0edc8a7e69765e66ec81feccd80004974bd6",
+        "rev": "97f6f9ea61bab06a7d1eb3156d04de7c7dd04f44",
         "type": "github"
       },
       "original": {
@@ -258,11 +258,11 @@
         "nixpkgs-lib": "nixpkgs-lib_3"
       },
       "locked": {
-        "lastModified": 1778716662,
-        "narHash": "sha256-m1Yf0wZ8j1OHjTc2UwHwyQRSnNeSgLJOd7q5Y45hzi4=",
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "f7c1a2d347e4c52d5fb8d10cb4d94b5884e546fb",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
         "type": "github"
       },
       "original": {
@@ -343,18 +343,17 @@
     "git-hooks_4": {
       "inputs": {
         "flake-compat": "flake-compat_4",
-        "gitignore": "gitignore",
         "nixpkgs": [
           "track",
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1778507602,
-        "narHash": "sha256-kTwur1wV+01SdqskVMSo6JMEpg71ps3HpbFY2GsflKs=",
+        "lastModified": 1796777749,
+        "narHash": "sha256-qcyNjaO/v0malsq7dh6Q8xyRVg1Q5GuRKPokD8iQVCM=",
         "owner": "cachix",
         "repo": "git-hooks.nix",
-        "rev": "61ab0e80d9c7ab14c256b5b453d8b3fb0189ba0a",
+        "rev": "98ad280009bf252197b1ea9f47830b1792c48659",
         "type": "github"
       },
       "original": {
@@ -376,28 +375,6 @@
       "original": {
         "owner": "coderabbitai",
         "repo": "git-worktree-runner",
-        "type": "github"
-      }
-    },
-    "gitignore": {
-      "inputs": {
-        "nixpkgs": [
-          "track",
-          "git-hooks",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1709087332,
-        "narHash": "sha256-HG2cCnktfHsKV0s4XW83gU3F57gaTljL9KNSuG6bnQs=",
-        "owner": "hercules-ci",
-        "repo": "gitignore.nix",
-        "rev": "637db329424fd7e46cf4185293b9cc8c88c95394",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "gitignore.nix",
         "type": "github"
       }
     },
@@ -558,11 +535,11 @@
     },
     "nixpkgs-lib_3": {
       "locked": {
-        "lastModified": 1777168982,
-        "narHash": "sha256-GOkGPcboWE9BmGCRMLX3worL4EMnsnG8MyKmXNeYuhQ=",
+        "lastModified": 1795928076,
+        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
-        "rev": "f5901329dade4a6ea039af1433fb087bd9c1fe14",
+        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
         "type": "github"
       },
       "original": {
@@ -742,11 +719,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798336659,
-        "narHash": "sha256-CM+OKQkBe9E1fkl2JUHtHQXoUoYpBQxUjmYdb2gc7ag=",
+        "lastModified": 1798337789,
+        "narHash": "sha256-oQ+SRbF1i5X9u8bCXOcx9DGpjCESfJ7ob9x7ZUeRuW4=",
         "owner": "ttak0422",
         "repo": "track",
-        "rev": "2508e82dbe0ee5bd928d7d5e72f4a590e4c93683",
+        "rev": "545aa426afa367ea073aaa3ae50bdb7e673876e8",
         "type": "github"
       },
       "original": {
@@ -846,11 +823,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798302487,
-        "narHash": "sha256-K3sBYhFmZcG+D2X7gYl3K1SaUfkENTl6QpuzaE4gTok=",
+        "lastModified": 1798336876,
+        "narHash": "sha256-satz1GJOdjWZkG7VH7pj2hWqXBAafUEF1jN/8fAguXo=",
         "owner": "ttak0422",
         "repo": "mimori",
-        "rev": "a42fa2a5d5843e00ebc43144851ea92804462d61",
+        "rev": "f436b31e2a0c188b528354315e238c276dddc7a3",
         "type": "github"
       },
       "original": {
