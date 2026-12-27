@@ -30,8 +30,22 @@
     };
   };
   outputs = inputs: {
-    packages.aarch64-darwin.azoo-key-skkserv =
-      inputs.nixpkgs.legacyPackages.aarch64-darwin.callPackage ./packages/azoo-key-skkserv.nix { };
+    packages.aarch64-darwin =
+      let
+        editor = inputs.dotfiles-nvim;
+        sdk = editor.inputs.v3-nixpkgs.legacyPackages.aarch64-darwin.dotnetCorePackages;
+      in
+      {
+        azoo-key-skkserv =
+          inputs.nixpkgs.legacyPackages.aarch64-darwin.callPackage ./packages/azoo-key-skkserv.nix
+            { };
+        # Use the editor's package set also on pins predating its shared SDK output.
+        dotnet =
+          editor.packages.aarch64-darwin."v3/dotnet" or (sdk.combinePackages [
+            sdk.sdk_11_0
+            sdk.sdk_10_0
+          ]);
+      };
 
     darwinConfigurations.macbook = import ./lib/mk-darwin.nix { inherit inputs; } {
       username = builtins.getEnv "DOTFILES_USERNAME";

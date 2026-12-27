@@ -81,6 +81,23 @@ The full system build and activation on a fresh Mac have not yet been verified.
 Open Ghostty after applying the configuration; its settings and fonts are included.
 Complete application sign-ins and macOS permission prompts as needed.
 
+### C# and F#
+
+Try the SDK before switching with `nix shell .#dotnet` from `next/`.
+After switching, open a fresh login shell. The profile includes .NET 11
+and 10, with `DOTNET_ROOT` pointing to the same installation as `dotnet`.
+Use `dotnet --list-sdks` to check both SDKs and `dotnet fsi` for F#
+Interactive. A project's `global.json` can select an installed SDK.
+
+To run a new console project in each language, use an empty directory.
+
+```sh
+dotnet new console -lang 'C#' -o CsApp
+dotnet run --project CsApp
+dotnet new console -lang 'F#' -o FsApp
+dotnet run --project FsApp
+```
+
 ### Track skills for local agents
 
 Home Manager links the same Track and Track Lab skills into `~/.agents/skills`
