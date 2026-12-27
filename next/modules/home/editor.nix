@@ -24,6 +24,9 @@ in
     [pdf]
     cursor = false
 
+    [scroll]
+    duration = 0
+
     [cursor]
     smear = true
     duration = 0.12
@@ -31,7 +34,7 @@ in
 
     [effects.crt]
     enabled = false
-    chroma = 0.5
+    chroma = 0.25
   '';
 
   xdg.configFile."neovide/config.toml".text = ''
