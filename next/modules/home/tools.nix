@@ -1,4 +1,7 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
+let
+  inherit (inputs.self.packages.${pkgs.stdenv.hostPlatform.system}) dotnet;
+in
 {
   home.packages = with pkgs; [
     bat # View files with syntax highlighting.
@@ -8,6 +11,7 @@
     tokei # Count lines of code by language.
     sd # Find and replace text using regular expressions.
     nodejs # Node.js runtime, including npm and npx.
+    dotnet # C#, F# and F# Interactive.
     htop # Monitor and manage running processes interactively.
   ];
 
@@ -15,4 +19,5 @@
     prefix = ''${HOME}/.npm-packages
   '';
   home.sessionPath = [ "$HOME/.npm-packages/bin" ];
+  home.sessionVariables.DOTNET_ROOT = "${dotnet}/share/dotnet";
 }
