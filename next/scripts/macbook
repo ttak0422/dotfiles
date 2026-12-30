@@ -1,8 +1,9 @@
 #!/bin/sh
 set -eu
 
-case "${1:-build}" in
-  build|switch) action=${1:-build} ;;
+action=${1-build}
+case "$#:$action" in
+  0:build|1:build|1:switch) ;;
   *) echo "Usage: $0 [build|switch]" >&2; exit 2 ;;
 esac
 if [ "$(id -u)" = 0 ]; then
@@ -43,7 +44,12 @@ if [ "$action" = switch ]; then
   # Refresh the installed bundle as the logged-in user after activation.
   app='/Applications/Nix Apps/Nagi.app'
   lsregister=/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister
-  if [ -d "$app" ] && ! "$lsregister" -f "$app"; then
-    echo "Nagi was installed, but Launch Services could not refresh its registration." >&2
+  if [ -d "$app" ]; then
+    "$lsregister" -f "$app" || {
+      status=$?
+      echo "System activation succeeded, but Launch Services could not refresh Nagi." >&2
+      printf 'Retry registration as the logged-in user with\n  "%s" -f "%s"\n' "$lsregister" "$app" >&2
+      exit "$status"
+    }
   fi
 fi

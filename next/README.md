@@ -61,6 +61,10 @@ Then clone and build:
 
 This checks out `main` without replacing an existing directory. The script uses
 the current account and expects its home at `/Users/<username>`.
+With no arguments, `./scripts/macbook` only builds the configuration. It accepts
+one action and no extra flags. Use `build` to check a configuration before
+activating it. From the repository root, `python3 tests/macbook.py` checks the
+wrapper with temporary files and stand-ins for Nix, sudo and Launch Services.
 
 ## 3. Apply
 
@@ -75,6 +79,13 @@ Run the wrapper without `sudo`; it requests privileges when needed. Use the
 `next` configuration, not the repository's legacy root flake. If existing files
 or applications conflict, inspect them rather than forcing an overwrite.
 The full system build and activation on a fresh Mac have not yet been verified.
+
+After activation, the wrapper refreshes the installed Nagi app in Launch
+Services so it picks up the new Neovim path. If this step fails, the system
+configuration is already active. The wrapper returns the registration
+command's exit status and prints the command to retry as your normal user.
+Retry just that command. Running `switch` again would repeat activation.
+The wrapper skips registration when the app is absent.
 
 ## 4. Finish setup
 
