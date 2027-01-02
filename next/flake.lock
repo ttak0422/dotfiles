@@ -72,11 +72,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798411456,
-        "narHash": "sha256-/6Omb9Ud8Cr/HiSufyYO17ge441zOOIujIQ2nqP6T/M=",
+        "lastModified": 1798899273,
+        "narHash": "sha256-aaCsJNxz3GheZbYREcYjLoG4AwtQ8y1ncumDJS9cEAw=",
         "owner": "ttak0422",
         "repo": "dotfiles-nvim",
-        "rev": "15547772a50ccc0262826b468b0abac6e5618d59",
+        "rev": "c8e62000ff6ae275b46800fbb43c3c6b11122eab",
         "type": "github"
       },
       "original": {
@@ -841,11 +841,11 @@
         "nuget-packageslock2nix": "nuget-packageslock2nix"
       },
       "locked": {
-        "lastModified": 1798382721,
-        "narHash": "sha256-fVz3mLklfmehUii625gJhAYWNj8K5C/u5W01Z1Iunwk=",
+        "lastModified": 1798899165,
+        "narHash": "sha256-ghnlhHu4g4YOYudDZabUXOlIgRpJcaTJ10RGqSbpwfs=",
         "owner": "ttak0422",
         "repo": "nagi",
-        "rev": "068b3a96e1756a5db5c88a65c718d4193467036c",
+        "rev": "115d5343a9388dabfbb35188a58006e33f7f4b26",
         "type": "github"
       },
       "original": {
